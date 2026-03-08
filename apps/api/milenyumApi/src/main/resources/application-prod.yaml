@@ -1,0 +1,9 @@
+spring:
+  config:
+    activate:
+      on-profile: prod
+
+iyzico:
+  api-key: ${IYZICO_API_KEY:production-api-key}
+  secret-key: ${IYZICO_SECRET_KEY:production-secret-key}
+  base-url: ${IYZICO_BASE_URL:https://api.iyzipay.com}

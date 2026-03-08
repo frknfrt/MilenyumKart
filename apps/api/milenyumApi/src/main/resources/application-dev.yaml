@@ -1,0 +1,9 @@
+spring:
+  config:
+    activate:
+      on-profile: dev
+
+iyzico:
+  api-key: ${IYZICO_API_KEY:sandbox-o5gXFpoNzRafTenMlwDUaV0k7mkMokaX}
+  secret-key: ${IYZICO_SECRET_KEY:sandbox-V7vfNLTefN1zqZyX9o1LOD849VPfdfJB}
+  base-url: ${IYZICO_BASE_URL:https://sandbox-api.iyzipay.com}

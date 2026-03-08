@@ -1,0 +1,29 @@
+﻿# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build
+dist/
+build/
+
+# Logs
+logs
+*.log
+
+# Env
+.env
+.env.local
+
+# IntelliJ
+.idea
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Java / Maven
+target/
+*.class
+.mvn/wrapper/maven-wrapper.jar
